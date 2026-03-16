@@ -1,0 +1,61 @@
+/* This file contains the CSS styles for the blog preview card. */
+
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif; /* Change this to your chosen font */
+    background-color: #f9f9f9; /* Light background color */
+    color: #333; /* Dark text color */
+    line-height: 1.6;
+}
+
+/* Container for the card */
+.card {
+    max-width: 300px; /* Adjust width as needed */
+    margin: 20px auto; /* Center the card */
+    border-radius: 10px; /* Rounded corners */
+    overflow: hidden; /* Clip the content */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+/* Image styles */
+.card img {
+    width: 100%; /* Full width */
+    height: auto; /* Maintain aspect ratio */
+}
+
+/* Content styles */
+.card-content {
+    padding: 20px; /* Space inside the card */
+}
+
+.card-content h2 {
+    font-size: 1.5em; /* Heading size */
+    margin-bottom: 10px; /* Space below heading */
+}
+
+.card-content p {
+    margin-bottom: 15px; /* Space below paragraph */
+}
+
+/* Link styles */
+.card-content a {
+    text-decoration: none; /* Remove underline */
+    color: #007BFF; /* Link color */
+}
+
+.card-content a:hover {
+    text-decoration: underline; /* Underline on hover */
+}
+
+/* Responsive styles */
+@media (min-width: 768px) {
+    .card {
+        max-width: 600px; /* Wider card for larger screens */
+    }
+}
